@@ -14,7 +14,7 @@
     "obsidian"
   ],
   "author": "",
-  "license": "Apache-2.0",
+  "license": "SEE LICENSE IN LICENSE",
   "devDependencies": {
     "wrangler": "^3.114.17"
   }

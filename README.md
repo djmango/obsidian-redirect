@@ -76,4 +76,8 @@ bun run dev
 
 ## License
 
-Apache-2.0
+Original project work in this revision is source-available under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). Grants already made under Apache-2.0 remain in effect.
+
+[Earlier versions](https://github.com/djmango/obsidian-redirect/tree/0c2434c32ea3be593b5d48655a9c755ae4b005b7) retain their original terms. Third-party rights and notices are unchanged.
+
+New original contributions must be offered under MITNC-1.0 unless agreed otherwise in writing. Identify third-party material and its license when submitting.
